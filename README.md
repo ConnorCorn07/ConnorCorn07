@@ -40,6 +40,17 @@ I'm a 19-year-old cybersecurity major on a full academic scholarship, building o
 
 ---
 
+## Other Projects
+
+| Project | Description | Repo |
+| --- | --- | --- |
+| **PBTracker** | Pokémon card collection tracker website (HTML/CSS/JS) | [ConnorCorn07/PBTracker](https://github.com/ConnorCorn07/PBTracker) |
+| **UIGO** | Terminal casino game in Java with blackjack, coin flip & slots (fake chips only) | [ConnorCorn07/UIGO](https://github.com/ConnorCorn07/UIGO) |
+| **Temp Cleanup** | Python script for a weekly temp-file cleanup | [ConnorCorn07/Automation-TempCleanup](https://github.com/ConnorCorn07/Automation-TempCleanup) |
+| **Hacker Toolkit** | A list of tools used in ethical hacking exercises | [ConnorCorn07/CYB301-Hacker_Toolkit](https://github.com/ConnorCorn07/CYB301-Hacker_Toolkit) |
+
+---
+
 <div align="center">
   <a href="https://github.com/ConnorCorn07">
     <img src="https://github-stats-extended.vercel.app/api?username=ConnorCorn07&show_icons=true&include_all_commits=true&theme=midnight-purple" alt="GitHub Stats" />
