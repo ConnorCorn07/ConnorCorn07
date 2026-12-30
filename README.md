@@ -4,7 +4,7 @@
 
 **Cybersecurity student • Open source builder • Car enthusiast**
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/cornstudiosdev)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/cornsystemsdev)
 [![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=flat&logo=fiverr&logoColor=white)](https://www.fiverr.com/connorcorn07)
 [![Email](https://img.shields.io/badge/Email-connorcorn07%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:connorcorn07@gmail.com)
 [![GitHub Org](https://img.shields.io/badge/Corn%20Systems-github.com%2FCorn--Systems-181717?style=flat&logo=github&logoColor=white)](https://github.com/Corn-Systems)
@@ -31,10 +31,12 @@ I'm a 19-year-old cybersecurity major on a full academic scholarship, building o
 
 | Project | Description | Status | Repo |
 | --- | --- | --- | --- |
-| **CornTools** | Unified launcher & manager for all Corn Systems tools (C#) | In Development | [Corn-Systems/CornTools](https://github.com/Corn-Systems/CornTools) |
-| **Win11 Optimizer** | C# WinForms/.NET 10 app for optimizing Windows 10/11 — bloatware removal, privacy, gaming & network tweaks | Stable | [Corn-Systems/win11op](https://github.com/Corn-Systems/win11op) |
-| **CornDownloader** | Auto-downloader for fresh Windows installs via winget | Active | [Corn-Systems/CornDownloader](https://github.com/Corn-Systems/CornDownloader) |
-| **CornWatch** | System health dashboard — CPU-Z + GPU-Z style monitoring | In Development | [Corn-Systems/CornWatch](https://github.com/Corn-Systems/CornWatch) |
+| **Win11 Optimizer** | C#/.NET 10 app for tuning Windows 11: debloat, privacy, gaming & network tweaks, undo, and the built-in CornClean disk cleaner | Stable | [Corn-Systems/win11op](https://github.com/Corn-Systems/win11op) |
+| **CornDownloader** | App installer for fresh Windows setups, via winget or direct download | Stable | [Corn-Systems/CornDownloader](https://github.com/Corn-Systems/CornDownloader) |
+| **CornWatch** | System health dashboard for CPU, GPU, RAM, drives & battery, with an in-game overlay | Stable | [Corn-Systems/CornWatch](https://github.com/Corn-Systems/CornWatch) |
+| **LightsOut** | One double-click makes your PC look turned off | Early Release | [Corn-Systems/LightsOut](https://github.com/Corn-Systems/LightsOut) |
+| **CornClicker** | Cross-platform autoclicker for Windows, macOS & Linux (Python) | In Development | [Corn-Systems/CornClicker](https://github.com/Corn-Systems/CornClicker) |
+| **CornTools** | One launcher to install and manage all Corn Systems tools (C#) | In Development | [Corn-Systems/CornTools](https://github.com/Corn-Systems/CornTools) |
 
 ---
 
@@ -51,7 +53,7 @@ I'm a 19-year-old cybersecurity major on a full academic scholarship, building o
 
 ## Hire Me / Support Me
 
-Need a **website**, **Minecraft server setup**, or a **custom Windows utility**? I'm available for freelance work. Reach me through the **Fiverr** or **Email** badges up top, or support open source development on **Ko-fi**.
+Need a **website**, **Minecraft server setup**, **custom PC build**, or a **custom Windows utility**? I'm available for freelance work. Reach me through the **Fiverr** or **Email** badges up top, or support open source development on **Ko-fi**.
 
 ---
 
